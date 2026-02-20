@@ -24,7 +24,7 @@ import (
 func main(){
     message, err := greetings.Hello("Gabriel")
 
-    if err !nil {
+    if err != nil {
         fmt.Println("Ocurrió un error:", err)
         return
     }
